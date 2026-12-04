@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Web Superpowers</title>
+  <meta name="description" content="Interactive tour of the phone hardware and native features a Progressive Web App can use.">
+  <meta name="theme-color" content="#1e1450">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="icons/icon-192.png" alt="" width="36" height="36">
+      <div>
+        <h1>Web Superpowers</h1>
+        <p class="sub">What a website can do on your phone</p>
+      </div>
+    </div>
+    <button id="installBtn" class="btn primary" hidden>Install</button>
+  </header>
+
+  <section class="hero">
+    <div class="stats">
+      <div><b id="statSupported">–</b><span>supported here</span></div>
+      <div><b id="statTotal">–</b><span>capabilities</span></div>
+      <div><b id="statMode">–</b><span>running as</span></div>
+      <div><b id="statNet">–</b><span>network</span></div>
+    </div>
+    <div class="filters" role="tablist" id="filters"></div>
+    <input id="search" type="search" placeholder="Search capabilities…" autocomplete="off">
+  </section>
+
+  <main id="grid" class="grid"></main>
+
+  <footer class="foot">
+    <p>No app store, no native code: everything here is plain HTML and JavaScript. Data stays on this device.</p>
+    <p id="swStatus" class="muted"></p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
